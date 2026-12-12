@@ -39,7 +39,7 @@ new_entries = []
 for f in POSTS:
     slug = Path(f).stem
     if slug == 'index': continue
-    url = f'https://audiolibres.com/blog/{slug}'
+    url = f'https://www.audiolibres.com/blog/{slug}'
     if url in seen_urls: continue
     new_entries.append(f'  <url>\n    <loc>{url}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>')
 
@@ -65,12 +65,12 @@ fi
 
 echo "── IndexNow ping (Bing/Yandex) ──"
 KEY="b6a76a819c5630711e1c240d71cc83ae"
-NEW_URLS=$(git diff HEAD~1 HEAD --name-only 2>/dev/null | grep '^blog/.*\.html$' | sed 's|^|https://audiolibres.com/|' | sed 's|\.html$||' || true)
+NEW_URLS=$(git diff HEAD~1 HEAD --name-only 2>/dev/null | grep '^blog/.*\.html$' | sed 's|^|https://www.audiolibres.com/|' | sed 's|\.html$||' || true)
 if [ -n "$NEW_URLS" ]; then
   URL_ARR=$(echo "$NEW_URLS" | python3 -c "import sys,json; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))")
   curl -sX POST 'https://api.indexnow.org/indexnow' \
     -H 'Content-Type: application/json' \
-    -d "{\"host\":\"audiolibres.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://audiolibres.com/$KEY.txt\",\"urlList\":$URL_ARR}" \
+    -d "{\"host\":\"audiolibres.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://www.audiolibres.com/$KEY.txt\",\"urlList\":$URL_ARR}" \
     > /dev/null && echo "  ✓ Pinged IndexNow with $(echo "$NEW_URLS" | wc -l) URLs"
 fi
 

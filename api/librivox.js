@@ -8,7 +8,7 @@
 const BASE = 'https://librivox.org/api/feed/audiobooks/';
 
 async function fetchJson(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'audiolibres/1.0 (+https://audiolibres.com)' } });
+  const r = await fetch(url, { headers: { 'User-Agent': 'audiolibres/1.0 (+https://www.audiolibres.com)' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r.json();
 }
