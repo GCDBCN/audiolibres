@@ -1,0 +1,28 @@
+
+/* ===== toque emilkowal.ski (31-12-2026) ===== */
+@font-face{font-family:'Inter';src:url(/assets/fonts/inter.woff2) format('woff2');font-weight:400 900;font-display:swap}
+html:root{--font:'Inter',system-ui,sans-serif;--display:'Inter',system-ui,sans-serif;--serif:'Inter',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif}
+body{font-family:'Inter',system-ui,sans-serif!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body *:not(code):not(pre):not(kbd):not(code *):not(pre *){font-family:inherit!important}
+body :is(h1,h2,.title):not(.x){font-weight:575!important;font-style:normal!important;letter-spacing:-.025em!important;text-wrap:balance;font-variation-settings:normal!important}
+body :is(h3,h4,h5,h6,.stats b):not(.x){font-weight:550!important;letter-spacing:-.015em!important;font-variation-settings:normal!important}
+body h1 :is(em,span,i,b,strong),body h2 :is(em,span,i,b,strong){color:inherit!important;font-style:normal!important;font-weight:inherit!important;background:none!important;-webkit-text-fill-color:currentColor!important;letter-spacing:inherit!important}
+.btn.btn{font-weight:500!important;letter-spacing:-.01em;border-radius:9px!important;box-shadow:none!important}
+html:root{--yt-red:#e5002e;--yt-red-dark:#bd0026;--yt-red-soft:#f5f5f5;--yt-red-light:#f5f5f5;--cream:#fff;--gray-100:#ececec;--gray-50:#f7f7f7;--ink:#171717}
+.eyebrow.eyebrow,.section-eyebrow.section-eyebrow,.hero-eyebrow.hero-eyebrow,.category.category{background:none!important;padding:0!important;text-transform:none!important;letter-spacing:-.005em!important;font-style:normal!important;font-weight:450!important;font-size:.95rem!important;color:#737373!important}.eyebrow .dot{display:none!important}
+.btn-primary.btn-primary:hover{transform:none!important}.nav-links a.btn-primary{color:#fff!important}
+section.hero#top{padding:150px 0 160px!important}section.hero#top .hero-visual{display:none!important}section.hero#top .hero-grid{display:block!important}section.hero#top .hero-grid>div{max-width:600px}
+section.hero#top h1{color:#fff!important;font-size:clamp(2.4rem,4.6vw,3.7rem)!important;line-height:1.06!important}section.hero#top :is(.hero-sub,.eyebrow){color:rgba(255,255,255,.76)!important}section.hero#top .hero-trust,section.hero#top .check{color:rgba(255,255,255,.6)!important}section.hero#top .btn-ghost{color:#fff!important;border:1px solid rgba(255,255,255,.34)!important;background:rgba(255,255,255,.08)!important}
+h1.hero-title .strike.strike{color:rgba(255,255,255,.5)!important}h1.hero-title .strike::after{height:3px!important;transform:none!important;background:#e5002e!important;top:56%!important}
+.feature-card.feature-card:hover{transform:none!important;box-shadow:none!important}.feature-icon.feature-icon{width:44px;height:44px;border-radius:10px;background:#f4f4f4!important;color:#171717}.feature-icon svg{width:21px;height:21px}
+.step.step{padding-top:34px}.step::before{top:0!important;font-size:1rem!important;font-weight:500!important;color:#a3a3a3!important;opacity:1!important}
+.section-title.section-title{font-size:clamp(1.8rem,3vw,2.5rem)!important}
+.featured-post.featured-post{box-shadow:none!important;border:1px solid #ececec;border-radius:16px!important}.featured-cover.featured-cover{box-shadow:none!important;aspect-ratio:4/3!important}
+html,body{overflow-x:clip}
+.play-chip.play-chip{box-shadow:none!important;width:38px!important;height:38px!important}.book-cover.book-cover{box-shadow:none!important}
+.article-sub.article-sub{color:#525252}.article-body p:first-child::first-letter{float:none!important;font-size:inherit!important;margin:0!important;color:inherit!important;line-height:inherit!important}
+@media(max-width:760px){section.hero#top{padding:84px 0 92px!important}}
+section.hero#top{background:linear-gradient(90deg,rgba(10,10,13,0.8) 0%,rgba(10,10,13,.76) 48%,rgba(10,10,13,.16) 100%),url(/assets/fotos/tren.webp) right center/cover no-repeat rgb(10,10,13)!important}
+@media(max-width:760px){section.hero#top{background:linear-gradient(180deg,rgba(10,10,13,.64),rgba(10,10,13,.86)),url(/assets/fotos/tren.webp) 82% 30%/cover no-repeat rgb(10,10,13)!important}}
+.featured-cover.featured-cover{background:linear-gradient(180deg,rgba(10,10,13,.05) 40%,rgba(10,10,13,.8)),url(/assets/fotos/musica.webp) center/cover no-repeat!important}
+.brand .brand-mark{display:none!important}.brand>span:not(.brand-mark),.brand>span b{color:inherit!important;font-weight:600!important;letter-spacing:-.03em}
